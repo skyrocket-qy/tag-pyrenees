@@ -14,6 +14,6 @@ func TestListTags(t *testing.T) {
 	teardown()
 }
 
-func setup()
+func setup() {}
 
-func teardown()
+func teardown() {}
